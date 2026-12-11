@@ -1,9 +1,9 @@
 {
   "cadence_note": "Scheduled ACLED check: daily, ~07:00 Yangon time",
-  "date_display": "10 Dec 2026",
-  "display": "10 Dec 2026 \u00b7 07:00 Yangon",
-  "last_checked_utc": "2026-12-10T00:30:24.450054+00:00",
-  "last_checked_yangon": "2026-12-10T07:00:24.450054+06:30",
+  "date_display": "11 Dec 2026",
+  "display": "11 Dec 2026 \u00b7 07:00 Yangon",
+  "last_checked_utc": "2026-12-11T00:30:22.637555+00:00",
+  "last_checked_yangon": "2026-12-11T07:00:22.637555+06:30",
   "recorded_time": true,
   "time_display": "07:00",
   "timezone_label": "Yangon time"
